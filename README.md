@@ -4,12 +4,12 @@
 [![rank](https://make.fun/badge/news-image-20261129/Lumskilat/news-image-20261129/rank.svg)](https://make.fun/bounty/news-image-20261129/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
 [![reward](https://make.fun/badge/news-image-20261129/Lumskilat/news-image-20261129/reward.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
 
-One image that sums up Sunday 29 November 2026 in world news. Four large
-panels cover the day's biggest stories — Spain voting in a snap general
-election, the Netanyahu-Eisenkot unity meeting in Herzliya, Beijing's
-remarks on Taiwan, and the Qatar Grand Prix — with an "ALSO TODAY" strip
-for the rest of the day's news. Every story pictured was first reported
-on 29 November 2026.
+One image that sums up Sunday 29 November 2026 in world news. Six
+panels cover the day's biggest stories — Spain and Ecuador voting,
+Russia's overnight drone attack on Ukraine, the Netanyahu-Eisenkot
+unity meeting in Herzliya, Beijing's remarks on Taiwan, and the Qatar
+Grand Prix — with an "ALSO TODAY" strip for the rest of the day's
+news. Every story pictured was first reported on 29 November 2026.
 
 ## Run it
 

@@ -2,10 +2,11 @@
 """Place the finished 29 November 2026 news poster where the grader looks.
 
 The poster itself (entry.png, shipped alongside this file) sums up Sunday
-29 November 2026 in a single image. Its four large panels cover Spain
-going to the polls in a snap general election, the Netanyahu-Eisenkot
-unity meeting in Herzliya, Beijing's remarks on Taiwan, and the Qatar
-Grand Prix, with an "ALSO TODAY" strip for the rest of the day's news.
+29 November 2026 in a single image. Its six panels cover Spain and
+Ecuador going to the polls, Russia's overnight drone attack on Ukraine,
+the Netanyahu-Eisenkot unity meeting in Herzliya, Beijing's remarks on
+Taiwan, and the Qatar Grand Prix, with an "ALSO TODAY" strip for the
+rest of the day's news.
 This program does nothing but copy that file into the output directory,
 so it needs no network, rolls no dice, and writes the same bytes on
 every run.
