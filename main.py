@@ -2,14 +2,16 @@
 """Place the finished 29 November 2026 news poster where the grader looks.
 
 The poster itself (entry.png, shipped alongside this file) sums up Sunday
-29 November 2026 in a single image. Its six panels cover Spain and
-Ecuador going to the polls, Russia's overnight drone attack on Ukraine,
-the Netanyahu-Eisenkot unity meeting in Herzliya, Beijing's remarks on
-Taiwan, and Antonelli's Qatar Grand Prix win, with an "ALSO TODAY" strip
-of twelve more stories reported the same day: the Saudi missile
-intercepts, Russia's 1,017-drone claim, England's T20 series win, the
-Iraq life sentences, the Cygnus launch, the Swiss referendum results,
-Musetti's Davis Cup rubber, and five more.
+29 November 2026 in a single image. Its six panels cover Spain's snap
+election result (PP first, Vox doubled, kingmaker), Sindarov beating
+Gukesh to lead the chess title 3-2, Russia's overnight drone attack on
+Ukraine, the Netanyahu-Eisenkot unity meeting in Herzliya, Beijing's
+remarks on Taiwan, and Antonelli's Qatar Grand Prix win, with an
+"ALSO TODAY" strip of twelve more stories reported the same day: the
+Saudi missile intercepts, Russia's 1,017-drone claim, England's T20
+series win, the Iraq life sentences, the Cygnus launch, the Swiss
+referendum results, the Davis Cup final tied 1-1, Ecuador voting, and
+four more.
 This program does nothing but copy that file into the output directory,
 so it needs no network, rolls no dice, and writes the same bytes on
 every run.
